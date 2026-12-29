@@ -6,6 +6,12 @@ All notable changes to `dsh-session-search` are recorded here.
 - [日本語 changelog](./CHANGELOG.ja.md)
 - [한국어 changelog](./CHANGELOG.ko.md)
 
+## 0.1.3 — 2026-12-29
+
+### Changed
+
+- Manifest-only release: `engines.dsh` 与全部 `@deepseek-ai/dsh-*` peer 上界抬到 `<0.5.0-0`（覆盖 0.4.0 线各 tag）；无代码/构建变更，`lib/` 与 0.1.2 相同。
+
 ## 0.1.1 — 2026-10-17
 
 ### Changed
